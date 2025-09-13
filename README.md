@@ -281,20 +281,9 @@ fabrica projeto final/
 
 **Luiz Ramalho**
 
-Desenvolvedor e Analista de Dados com experiência em:
-- Modelagem de bancos de dados
-- Desenvolvimento SQL
-- Análise de dados com Python
-- Business Intelligence com Power BI
-- Machine Learning aplicado
-
 ## 📄 Licença
 
-Este projeto é destinado para uso educacional e demonstração de competências técnicas.
-
-## 🤝 Contribuições
-
-Este é um projeto de portfólio pessoal. Para sugestões ou melhorias, entre em contato através dos canais apropriados.
+Este projeto é destinado para uso educacional.
 
 ---
 
