@@ -1,0 +1,390 @@
+nome_paciente,idade,faixa_etaria,sexo,peso_kg,altura_m,imc,imc_calculado,categoria_imc,saturacao_oxigenio,problema_respiratorio,desconforto_garganta,aperto_peito,doenca_pulmonar,tabagismo,exposicao_poluicao,consumo_alcool,historico_familiar,historico_tabagismo_familiar,descoloracao_dedos,estresse_mental,doenca_cronica,nivel_energia,fraqueza_imunologica,estresse_imunologico,risco_cancer_pulmao,score_risco,categoria_score
+Ana Silva,54,50-59 anos,Feminino,38.8,1.79,12.1,12.10948472269904,Abaixo do Peso,96.7,Não,Não,Não,Não,Não,Baixa,Sim,Não,Sim,Não,Baixo,Sim,Alto,Não,Baixo,Sem Risco,5,Baixo Risco
+Mariana Lima,38,30-39 anos,Masculino,77.8,1.6,30.4,30.390624999999996,Obesidade,96.95772442588726,Sim,Não,Não,Não,Não,Média,Não,Não,Sim,Não,Moderado,Sim,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Tiago Barbosa,50,50-59 anos,Masculino,57.8,1.62,22.0,22.024081694863582,Peso Normal,92.1,Não,Não,Sim,Não,Não,Média,Sim,Não,Não,Não,Alto,Não,Alto,Não,Baixo,Sem Risco,25,Baixo Risco
+Carlos Alves,56,50-59 anos,Masculino,83.4,1.64,31.0,31.00832837596669,Obesidade,99.2,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Sim,Alto,Não,Alto,Sem Risco,15,Baixo Risco
+Paula Costa,18,18-29 anos,Outro,85.5,1.8,26.4,26.38888888888889,Sobrepeso,99.1,Não,Não,Não,Não,Sim,Média,Não,Sim,Não,Não,Baixo,Não,Moderado,Não,Baixo,Risco,70,Alto Risco
+Mariana Moura,67,60-69 anos,Masculino,106.3,1.72,35.9,35.93158464034614,Obesidade,97.4,Sim,Não,Não,Não,Não,Baixa,Não,Sim,Não,Não,Baixo,Não,Moderado,Não,Alto,Sem Risco,55,Médio Risco
+Luiza Barbosa,21,18-29 anos,Masculino,66.0,1.82,19.9,19.925129815239703,Peso Normal,96.9,Não,Não,Não,Não,Sim,Média,Sim,Não,Não,Sim,Moderado,Sim,Moderado,Não,Moderado,Sem Risco,45,Médio Risco
+Carlos Gomes,41,40-49 anos,Outro,90.2,1.59,35.7,35.678968395237526,Obesidade,99.3,Não,Não,Não,Não,Sim,Média,Sim,Não,Sim,Sim,Moderado,Sim,Moderado,Não,Baixo,Sem Risco,55,Médio Risco
+Ana Rodrigues,51,50-59 anos,Feminino,80.6,1.59,31.9,31.88165025117677,Obesidade,99.0,Sim,Não,Não,Sim,Não,Alta,Sim,Sim,Sim,Não,Moderado,Não,Moderado,Não,Moderado,Risco,75,Alto Risco
+Maria Moura,37,30-39 anos,Outro,74.0,1.94,19.7,19.66202572005527,Peso Normal,94.2,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,25,Baixo Risco
+Pedro Moreira,33,30-39 anos,Feminino,88.7,1.71,30.3,30.33411990014022,Obesidade,98.2,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Alto,Sim,Alto,Não,Baixo,Sem Risco,10,Baixo Risco
+Tiago Costa,62,60-69 anos,Masculino,73.3,1.77,23.4,23.39685275623224,Peso Normal,97.1,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,10,Baixo Risco
+Mariana Ferreira,80,70+ anos,Feminino,98.5,1.77,31.4,31.440518369561744,Obesidade,92.3,Não,Não,Não,Não,Sim,Baixa,Não,Sim,Sim,Não,Baixo,Não,Moderado,Não,Moderado,Risco,80,Alto Risco
+Ana Martins,41,40-49 anos,Feminino,109.8,1.79,34.3,34.26859336475141,Obesidade,92.8,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Sim,Alto,Não,Moderado,Não,Alto,Risco,65,Alto Risco
+Luiza Rodrigues,54,50-59 anos,Feminino,75.0,1.71,25.6,25.64891761567662,Sobrepeso,98.9,Não,Sim,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Sim,Moderado,Não,Alto,Sem Risco,10,Baixo Risco
+Pedro Freitas,39,30-39 anos,Feminino,69.2,1.78,21.8,21.84067668223709,Peso Normal,102.3,Sim,Sim,Não,Sim,Não,Alta,Sim,Sim,Não,Não,Baixo,Não,Baixo,Sim,Moderado,Risco,60,Alto Risco
+Luiza Moura,59,50-59 anos,Feminino,78.2,1.78,24.7,24.68122711778816,Peso Normal,98.6,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,50,Médio Risco
+Gabriel Santos,44,40-49 anos,Masculino,92.6,1.69,32.4,32.42183396939883,Obesidade,95.5,Não,Não,Não,Não,Não,Média,Não,Sim,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,45,Médio Risco
+Gabriel Martins,36,30-39 anos,Feminino,47.4,1.84,14.0,14.00047258979206,Abaixo do Peso,97.6,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Baixo,Não,Baixo,Sim,Moderado,Sem Risco,45,Médio Risco
+Tiago Gomes,38,30-39 anos,Feminino,81.4,1.7,28.2,28.16608996539793,Sobrepeso,96.9,Não,Não,Não,Não,Sim,Média,Não,Sim,Não,Não,Moderado,Não,Alto,Não,Baixo,Sem Risco,70,Alto Risco
+Gustavo Moura,68,60-69 anos,Masculino,49.3,1.73,16.5,16.472317818837915,Abaixo do Peso,99.4,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Moderado,Sim,Moderado,Não,Baixo,Sem Risco,35,Médio Risco
+Mariana Moreira,58,50-59 anos,Outro,54.1,1.65,19.9,19.87144168962351,Peso Normal,100.7,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Alto,Sim,Moderado,Não,Moderado,Sem Risco,5,Baixo Risco
+Tiago Martins,48,40-49 anos,Masculino,79.7,1.84,23.5,23.540879017013232,Peso Normal,97.1,Não,Não,Não,Não,Não,Baixa,Sim,Não,Sim,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,0,Baixo Risco
+André Araújo,33,30-39 anos,Masculino,102.4,1.58,41.0,41.01906745713828,Obesidade,96.3,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Moderado,Não,Baixo,Sim,Moderado,Sem Risco,55,Médio Risco
+Ana Lima,24,18-29 anos,Outro,108.8,1.67,39.0,39.011796765749935,Obesidade,96.9,Sim,Não,Não,Não,Não,Baixa,Sim,Não,Sim,Não,Moderado,Não,Baixo,Sim,Baixo,Sem Risco,25,Baixo Risco
+Carolina Oliveira,36,30-39 anos,Feminino,87.2,1.77,27.8,27.833636566759232,Sobrepeso,95.6,Sim,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,50,Médio Risco
+André Ribeiro,26,18-29 anos,Masculino,62.1,1.64,23.1,23.088935157644265,Peso Normal,100.4,Não,Não,Não,Sim,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Alto,Não,Baixo,Sem Risco,0,Baixo Risco
+Ana Moreira,62,60-69 anos,Feminino,68.2,1.66,24.7,24.74960081289012,Peso Normal,98.6,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,25,Baixo Risco
+Ana Ferreira,48,40-49 anos,Feminino,69.5,1.61,26.8,26.812237182207472,Sobrepeso,94.9,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Alto,Não,Baixo,Sem Risco,15,Baixo Risco
+João Ribeiro,26,18-29 anos,Masculino,40.9,1.63,15.4,15.393880085814295,Abaixo do Peso,99.0,Sim,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Sim,Moderado,Não,Moderado,Sem Risco,30,Médio Risco
+André Souza,53,50-59 anos,Feminino,73.9,1.79,23.1,23.06419899503761,Peso Normal,95.5,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,20,Baixo Risco
+André Freitas,62,60-69 anos,Feminino,80.7,1.72,27.3,27.278258518117905,Sobrepeso,94.9,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Alto,Não,Alto,Não,Moderado,Sem Risco,40,Médio Risco
+Luiza Moreira,49,40-49 anos,Masculino,53.5,1.73,17.9,17.875639012329177,Abaixo do Peso,95.8,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Sim,Moderado,Não,Moderado,Sem Risco,15,Baixo Risco
+Carolina Gomes,35,30-39 anos,Masculino,101.9,1.65,37.4,37.428833792470165,Obesidade,91.2,Não,Não,Não,Não,Não,Média,Não,Não,Sim,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,35,Médio Risco
+Beatriz Ferreira,48,40-49 anos,Feminino,61.1,1.69,21.4,21.392808375056894,Peso Normal,99.7,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Moderado,Sem Risco,0,Baixo Risco
+Tiago Oliveira,63,60-69 anos,Feminino,69.4,1.65,25.5,25.491276400367315,Sobrepeso,96.95772442588726,Sim,Não,Não,Não,Não,Baixa,Não,Sim,Não,Sim,Moderado,Não,Baixo,Não,Baixo,Risco,50,Médio Risco
+Larissa Moreira,49,40-49 anos,Outro,82.9,1.59,32.8,32.791424389857994,Obesidade,96.7,Não,Não,Não,Sim,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,40,Médio Risco
+Carlos Moreira,38,30-39 anos,Feminino,110.3,1.76,35.6,35.608212809917354,Obesidade,93.5,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,20,Baixo Risco
+Fernanda Martins,29,18-29 anos,Feminino,103.0,1.79,32.1,32.14631253706189,Obesidade,97.3,Não,Não,Sim,Não,Sim,Baixa,Não,Não,Não,Sim,Alto,Não,Moderado,Não,Alto,Sem Risco,40,Médio Risco
+Felipe Nunes,39,30-39 anos,Feminino,87.1,1.56,35.8,35.79059829059828,Obesidade,97.1,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Alto,Sem Risco,55,Médio Risco
+Mariana Oliveira,43,40-49 anos,Feminino,76.9,1.76,24.8,24.82567148760331,Peso Normal,97.6,Não,Não,Não,Não,Sim,Média,Não,Não,Sim,Não,Moderado,Não,Baixo,Não,Alto,Sem Risco,45,Médio Risco
+Tiago Alves 43,55,50-59 anos,Masculino,84.7,1.68,30.0,30.00992063492064,Obesidade,99.7,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Alto,Não,Baixo,Sem Risco,30,Médio Risco
+Pedro Nunes,49,40-49 anos,Feminino,73.5,1.63,27.7,27.663818736121044,Sobrepeso,99.7,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Alto,Não,Moderado,Não,Moderado,Sem Risco,5,Baixo Risco
+Mariana Araújo,39,30-39 anos,Feminino,65.4,1.71,22.4,22.365856160870017,Peso Normal,100.0,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Alto,Não,Baixo,Não,Moderado,Risco,55,Médio Risco
+Ana Souza,55,50-59 anos,Feminino,70.7,1.79,22.1,22.065478605536654,Peso Normal,99.7,Sim,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,20,Baixo Risco
+Camila Barbosa,56,50-59 anos,Masculino,67.7,1.74,22.4,22.36094596379971,Peso Normal,99.8,Não,Não,Não,Não,Não,Média,Sim,Sim,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,40,Médio Risco
+Ana Santos,59,50-59 anos,Feminino,71.3,1.72,24.1,24.100865332612223,Peso Normal,93.3,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Baixo,Sem Risco,30,Médio Risco
+Ana Alves,64,60-69 anos,Feminino,59.6,1.68,21.1,21.11678004535148,Peso Normal,93.2,Sim,Não,Não,Não,Sim,Alta,Sim,Não,Não,Não,Alto,Não,Baixo,Não,Moderado,Risco,90,Alto Risco
+Lucas Barbosa,63,60-69 anos,Feminino,59.2,1.83,17.7,17.67744632565917,Abaixo do Peso,100.3,Não,Não,Não,Sim,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Risco,40,Médio Risco
+Maria Moreira,44,40-49 anos,Masculino,78.2994918699187,1.78,27.116718587746625,24.7126284149472,Peso Normal,96.9,Não,Não,Não,Não,Sim,Média,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,45,Médio Risco
+Mariana Pereira,44,40-49 anos,Feminino,105.2,1.73,35.1,35.149854656019244,Obesidade,95.3,Não,Não,Não,Sim,Sim,Baixa,Sim,Não,Sim,Sim,Baixo,Não,Moderado,Não,Alto,Risco,40,Médio Risco
+Carlos Martins,49,40-49 anos,Masculino,77.6,1.89,21.7,21.723915903810084,Peso Normal,99.4,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Moderado,Não,Baixo,Sim,Baixo,Sem Risco,15,Baixo Risco
+Gustavo Silva,48,40-49 anos,Feminino,54.6,1.88,15.4,15.448166591217747,Abaixo do Peso,97.3,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,30,Médio Risco
+Felipe Ferreira,25,18-29 anos,Feminino,86.2,1.67,30.9,30.90824339345262,Obesidade,95.6,Não,Não,Não,Não,Não,Média,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Alto,Sem Risco,25,Baixo Risco
+Lucas Costa,42,40-49 anos,Masculino,87.7,1.57,35.6,35.579536695200616,Obesidade,94.2,Não,Sim,Não,Não,Não,Baixa,Sim,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,20,Baixo Risco
+Tiago Moreira,59,50-59 anos,Feminino,79.2,1.52,34.3,34.279778393351805,Obesidade,100.1,Não,Não,Não,Não,Não,Média,Sim,Sim,Sim,Não,Moderado,Não,Baixo,Sim,Moderado,Sem Risco,50,Médio Risco
+Maria Santos,60,60-69 anos,Masculino,86.2,1.62,32.8,32.845602804450536,Obesidade,97.9,Não,Não,Não,Não,Não,Média,Sim,Sim,Não,Não,Moderado,Sim,Baixo,Não,Moderado,Sem Risco,50,Médio Risco
+Maria Nunes,61,60-69 anos,Masculino,82.8,1.74,27.3,27.34839476813317,Sobrepeso,97.8,Não,Não,Não,Não,Não,Média,Não,Não,Sim,Sim,Alto,Não,Baixo,Não,Alto,Sem Risco,30,Médio Risco
+Gustavo Souza,18,18-29 anos,Feminino,89.4,1.73,29.9,29.87069397574259,Sobrepeso,95.3,Não,Não,Não,Sim,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Alto,Sem Risco,5,Baixo Risco
+Tiago Freitas,37,30-39 anos,Masculino,105.7,1.72,35.7,35.728772309356415,Obesidade,96.3,Não,Não,Não,Não,Não,Baixa,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,10,Baixo Risco
+Camila Dias,67,60-69 anos,Feminino,67.2,1.78,21.2,21.20944325211463,Peso Normal,96.8,Não,Não,Não,Não,Não,Alta,Sim,Não,Não,Sim,Moderado,Não,Moderado,Não,Baixo,Sem Risco,35,Médio Risco
+Rafael Costa,36,30-39 anos,Feminino,84.2,1.63,31.7,31.69106853852234,Obesidade,102.4,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Moderado,Não,Baixo,Sim,Moderado,Sem Risco,35,Médio Risco
+Mariana Ribeiro,52,50-59 anos,Feminino,83.0,1.78,26.2,26.19618735008206,Sobrepeso,95.7,Não,Sim,Não,Não,Não,Baixa,Não,Sim,Não,Não,Baixo,Não,Baixo,Não,Baixo,Sem Risco,30,Médio Risco
+Felipe Gomes,71,70+ anos,Masculino,70.0,1.57,28.4,28.39871800073025,Sobrepeso,98.0,Não,Não,Não,Não,Não,Alta,Sim,Não,Não,Sim,Moderado,Sim,Moderado,Não,Moderado,Risco,40,Médio Risco
+João Moura,49,40-49 anos,Masculino,61.4,1.51,26.9,26.9286434805491,Sobrepeso,100.1,Sim,Não,Não,Não,Não,Baixa,Não,Sim,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Lucas Rodrigues,42,40-49 anos,Feminino,74.8,1.83,22.3,22.335692316880166,Peso Normal,94.5,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Sim,Baixo,Não,Alto,Não,Moderado,Risco,65,Alto Risco
+Carolina Nunes 74,42,40-49 anos,Feminino,77.6,1.62,29.6,29.568663313519277,Sobrepeso,97.0,Não,Não,Não,Não,Sim,Média,Não,Sim,Não,Não,Baixo,Não,Baixo,Não,Moderado,Risco,70,Alto Risco
+Paula Lima,49,40-49 anos,Feminino,95.8,1.76,30.9,30.927169421487605,Obesidade,101.3,Não,Não,Não,Não,Não,Média,Não,Não,Não,Sim,Baixo,Sim,Baixo,Sim,Moderado,Sem Risco,25,Baixo Risco
+Gabriel Costa,61,60-69 anos,Feminino,89.2,1.75,29.1,29.1265306122449,Sobrepeso,95.1,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,15,Baixo Risco
+Pedro Barbosa,50,50-59 anos,Masculino,105.2,1.76,34.0,33.961776859504134,Obesidade,93.8,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Sim,Moderado,Não,Moderado,Sem Risco,20,Baixo Risco
+João Gomes,44,40-49 anos,Feminino,66.2,1.76,21.4,21.371384297520663,Peso Normal,97.0,Não,Não,Não,Sim,Sim,Baixa,Não,Não,Não,Não,Alto,Não,Moderado,Não,Moderado,Risco,30,Médio Risco
+Paula Silva,70,70+ anos,Masculino,76.8,1.69,26.9,26.88981478239557,Sobrepeso,99.4,Não,Não,Não,Não,Não,Baixa,Não,Não,Sim,Não,Moderado,Sim,Baixo,Não,Baixo,Sem Risco,15,Baixo Risco
+Paula Santos,33,30-39 anos,Masculino,49.6,1.72,16.8,16.7658193618172,Abaixo do Peso,101.6,Não,Não,Não,Não,Não,Baixa,Sim,Sim,Sim,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,20,Baixo Risco
+Camila Lima,42,40-49 anos,Feminino,76.5,1.68,27.1,27.1045918367347,Sobrepeso,98.0,Não,Não,Não,Não,Não,Baixa,Não,Não,Sim,Não,Moderado,Sim,Moderado,Não,Moderado,Sem Risco,5,Baixo Risco
+Maria Rodrigues,60,60-69 anos,Feminino,88.5,1.71,30.3,30.26572278649841,Obesidade,95.0,Sim,Não,Não,Não,Não,Baixa,Não,Não,Sim,Não,Baixo,Sim,Baixo,Não,Moderado,Sem Risco,30,Médio Risco
+Carolina Lima,54,50-59 anos,Feminino,56.3,1.71,19.3,19.25378749016792,Peso Normal,99.3,Não,Não,Não,Não,Não,Média,Sim,Não,Sim,Não,Moderado,Sim,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+Luiza Pereira,52,50-59 anos,Masculino,91.8,1.64,34.1,34.131469363474125,Obesidade,96.9,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Sim,Baixo,Não,Moderado,Não,Baixo,Sem Risco,30,Médio Risco
+Luiza Gomes,48,40-49 anos,Outro,67.0,1.72,22.6,22.647376960519203,Peso Normal,99.1,Não,Não,Não,Não,Sim,Baixa,Sim,Não,Não,Não,Moderado,Não,Alto,Não,Baixo,Sem Risco,30,Médio Risco
+Gustavo Santos,18,18-29 anos,Feminino,76.5,1.81,23.4,23.350935563627484,Peso Normal,95.5,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,0,Baixo Risco
+Carlos Moura,64,60-69 anos,Feminino,83.3,1.74,27.5,27.513542079534943,Sobrepeso,94.2,Não,Não,Não,Não,Sim,Baixa,Não,Sim,Não,Não,Alto,Não,Moderado,Não,Moderado,Risco,75,Alto Risco
+Mariana Silva,57,50-59 anos,Outro,78.2994918699187,1.73,27.116718587746625,26.161746757298506,Sobrepeso,101.7,Sim,Sim,Não,Não,Sim,Alta,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Alto,Risco,80,Alto Risco
+Gabriel Ribeiro,60,60-69 anos,Feminino,92.3,1.85,27.0,26.96859021183345,Sobrepeso,95.7,Sim,Não,Não,Sim,Sim,Média,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Moderado,Risco,70,Alto Risco
+Beatriz Nunes,48,40-49 anos,Feminino,91.3,1.72,30.9,30.861276365603032,Obesidade,99.9,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Sim,Alto,Não,Moderado,Sem Risco,40,Médio Risco
+João Souza,33,30-39 anos,Feminino,71.6,1.64,26.6,26.62105889351577,Sobrepeso,99.0,Não,Não,Não,Sim,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Alto,Não,Moderado,Sem Risco,5,Baixo Risco
+Luiza Dias,26,18-29 anos,Feminino,64.7,1.72,21.9,21.86992969172526,Peso Normal,98.9,Não,Não,Não,Sim,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Baixo,Sim,Baixo,Sem Risco,30,Médio Risco
+Maria Souza,42,40-49 anos,Feminino,102.2,1.78,32.3,32.25602827925767,Obesidade,95.4,Não,Não,Sim,Sim,Não,Alta,Não,Não,Sim,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,35,Médio Risco
+Gabriel Barbosa,45,40-49 anos,Masculino,78.2994918699187,1.63,27.116718587746625,29.470244220677746,Sobrepeso,94.5,Não,Sim,Não,Não,Não,Baixa,Não,Não,Não,Sim,Baixo,Não,Moderado,Não,Alto,Sem Risco,15,Baixo Risco
+Gustavo Dias,85,70+ anos,Masculino,82.3,1.72,27.8,27.819091400757166,Sobrepeso,95.8,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Risco,45,Médio Risco
+Camila Silva,66,60-69 anos,Feminino,94.7,1.59,37.5,37.458961275266006,Obesidade,92.8,Não,Sim,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Baixo,Não,Baixo,Sem Risco,30,Médio Risco
+Beatriz Barbosa,74,70+ anos,Feminino,88.5,1.67,31.7,31.7329413030227,Obesidade,95.8,Sim,Não,Sim,Não,Sim,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Baixo,Risco,80,Alto Risco
+Fernanda Nunes,45,40-49 anos,Outro,94.3,1.71,32.2,32.24923908211074,Obesidade,102.8,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Alto,Não,Moderado,Não,Alto,Sem Risco,25,Baixo Risco
+Carlos Barbosa,64,60-69 anos,Outro,68.6,1.7055828220858895,27.116718587746625,23.5818834735482,Peso Normal,96.5,Sim,Não,Não,Não,Não,Baixa,Não,Não,Sim,Sim,Alto,Não,Moderado,Não,Baixo,Sem Risco,25,Baixo Risco
+Luiza Freitas,61,60-69 anos,Outro,53.4,1.55,22.2,22.226847034339222,Peso Normal,98.3,Não,Não,Não,Sim,Sim,Média,Não,Não,Sim,Sim,Moderado,Não,Baixo,Não,Moderado,Risco,55,Médio Risco
+Felipe Moura,39,30-39 anos,Feminino,90.8,1.69,31.8,31.79160393543644,Obesidade,97.0,Não,Não,Não,Não,Sim,Média,Sim,Não,Não,Não,Baixo,Sim,Baixo,Não,Moderado,Sem Risco,55,Médio Risco
+Pedro Ferreira,28,18-29 anos,Feminino,65.0,1.8,20.1,20.061728395061728,Peso Normal,93.5,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Baixo,Sem Risco,55,Médio Risco
+Pedro Alves,43,40-49 anos,Feminino,76.8,1.7,26.6,26.574394463667826,Sobrepeso,98.5,Não,Sim,Não,Não,Não,Média,Não,Não,Não,Sim,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,20,Baixo Risco
+Carlos Lima,62,60-69 anos,Feminino,80.5,1.7,27.9,27.85467128027682,Sobrepeso,95.2,Sim,Sim,Não,Não,Não,Baixa,Não,Não,Não,Não,Alto,Sim,Moderado,Não,Baixo,Sem Risco,30,Médio Risco
+Larissa Freitas,44,40-49 anos,Masculino,74.9,1.64,27.8,27.84800713860798,Sobrepeso,100.7,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,5,Baixo Risco
+Felipe Barbosa,53,50-59 anos,Feminino,65.5,1.89,18.3,18.33655272808712,Abaixo do Peso,100.5,Não,Não,Não,Sim,Sim,Baixa,Não,Não,Sim,Não,Moderado,Não,Moderado,Não,Baixo,Risco,35,Médio Risco
+Gustavo Araújo,76,70+ anos,Masculino,78.7,1.73,26.3,26.295566173276757,Sobrepeso,97.0,Não,Não,Sim,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Sim,Moderado,Risco,45,Médio Risco
+Luiza Nunes,30,30-39 anos,Feminino,57.8,1.56,23.8,23.7508218277449,Peso Normal,98.5,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Moderado,Não,Baixo,Não,Baixo,Sem Risco,0,Baixo Risco
+Ana Moura,64,60-69 anos,Feminino,79.6,1.75,26.0,25.99183673469388,Sobrepeso,95.5,Sim,Não,Sim,Não,Sim,Média,Não,Sim,Sim,Não,Baixo,Não,Baixo,Não,Alto,Risco,95,Alto Risco
+André Moreira,35,30-39 anos,Feminino,78.2,1.76,25.2,25.24535123966942,Sobrepeso,93.7,Não,Não,Não,Sim,Não,Baixa,Não,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,15,Baixo Risco
+Carolina Nunes,62,60-69 anos,Feminino,78.2994918699187,1.6,27.116718587746625,30.585739011686982,Obesidade,98.9,Sim,Sim,Não,Não,Não,Média,Não,Não,Sim,Não,Alto,Não,Moderado,Sim,Alto,Sem Risco,50,Médio Risco
+Luiza Araújo,57,50-59 anos,Feminino,69.0,1.72,23.3,23.323418063818284,Peso Normal,94.1,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,15,Baixo Risco
+Rafael Nunes,55,50-59 anos,Feminino,81.5,1.74,26.9,26.919011758488573,Sobrepeso,97.3,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Sim,Moderado,Sem Risco,40,Médio Risco
+Rafael Moura,40,40-49 anos,Feminino,77.1,1.74,25.5,25.46571541815299,Sobrepeso,94.2,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,30,Médio Risco
+Lucas Lima,23,18-29 anos,Masculino,98.8,1.8,30.5,30.493827160493822,Obesidade,98.0,Não,Não,Não,Não,Não,Baixa,Não,Não,Sim,Não,Moderado,Não,Moderado,Sim,Baixo,Sem Risco,10,Baixo Risco
+Carlos Oliveira,43,40-49 anos,Feminino,76.7,1.57,31.1,31.11688100937158,Obesidade,95.7,Sim,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Alto,Não,Baixo,Não,Baixo,Sem Risco,55,Médio Risco
+Paula Moura,37,30-39 anos,Feminino,87.8,1.56,36.1,36.07823800131492,Obesidade,97.4,Não,Não,Não,Não,Sim,Baixa,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Camila Martins,44,40-49 anos,Masculino,77.6,1.68,27.5,27.49433106575964,Sobrepeso,97.7,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Sim,Moderado,Não,Alto,Sem Risco,5,Baixo Risco
+Paula Moreira,39,30-39 anos,Feminino,104.2,1.61,40.2,40.19906639404344,Obesidade,101.3,Sim,Não,Sim,Não,Não,Baixa,Não,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,25,Baixo Risco
+Larissa Alves,55,50-59 anos,Feminino,76.1,1.73,25.4,25.426843529686924,Sobrepeso,94.4,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+João Martins,44,40-49 anos,Outro,79.7,1.7055828220858895,27.116718587746625,27.39761097437014,Sobrepeso,94.9,Não,Não,Não,Não,Não,Alta,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Luiza Santos,64,60-69 anos,Feminino,74.9,1.89,21.0,20.968058005095045,Peso Normal,96.95772442588726,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,25,Baixo Risco
+Rafael Barbosa,36,30-39 anos,Masculino,79.5,1.7,27.5,27.508650519031143,Sobrepeso,95.4,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+Larissa Silva,33,30-39 anos,Masculino,83.2,1.56,34.2,34.18803418803419,Obesidade,96.95772442588726,Sim,Não,Não,Não,Não,Média,Não,Sim,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,60,Alto Risco
+Beatriz Alves,43,40-49 anos,Masculino,76.5,1.65,28.1,28.09917355371901,Sobrepeso,98.8,Sim,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Sim,Alto,Sem Risco,35,Médio Risco
+João Alves,22,18-29 anos,Masculino,72.7,1.84,21.5,21.47329867674858,Peso Normal,98.6,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,15,Baixo Risco
+Ana Dias,31,30-39 anos,Feminino,81.6,1.6,31.9,31.874999999999996,Obesidade,97.9,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Sim,Baixo,Não,Moderado,Sem Risco,25,Baixo Risco
+Rafael Rodrigues,41,40-49 anos,Masculino,82.3,1.71,28.1,28.14541226360248,Sobrepeso,96.6,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Baixo,Não,Alto,Não,Moderado,Sem Risco,50,Médio Risco
+Luiza Ferreira,52,50-59 anos,Masculino,91.1,1.64,33.9,33.87120761451517,Obesidade,97.8,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Baixo,Não,Alto,Sem Risco,15,Baixo Risco
+Fernanda Dias,37,30-39 anos,Outro,60.5,1.7,20.9,20.934256055363324,Peso Normal,93.8,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Sim,Baixo,Sim,Moderado,Não,Baixo,Sem Risco,25,Baixo Risco
+Gustavo Costa,21,18-29 anos,Feminino,77.3,1.57,31.4,31.360298592234976,Obesidade,96.0,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Sim,Moderado,Não,Moderado,Não,Alto,Sem Risco,10,Baixo Risco
+Tiago Santos,54,50-59 anos,Outro,84.1,1.7055828220858895,27.116718587746625,28.91015160532658,Sobrepeso,95.9,Não,Não,Não,Não,Sim,Média,Sim,Não,Sim,Não,Alto,Sim,Moderado,Não,Moderado,Sem Risco,55,Médio Risco
+Beatriz Oliveira,55,50-59 anos,Feminino,77.3,1.59,30.6,30.576322139155884,Obesidade,100.1,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Sim,Moderado,Não,Moderado,Sem Risco,30,Médio Risco
+João Barbosa,64,60-69 anos,Masculino,77.3,1.66,28.1,28.051966903759617,Sobrepeso,96.1,Não,Sim,Sim,Não,Sim,Baixa,Não,Não,Não,Sim,Baixo,Não,Moderado,Não,Moderado,Risco,45,Médio Risco
+Camila Rodrigues,26,18-29 anos,Feminino,101.0,1.71,34.5,34.54054238911118,Obesidade,98.9,Não,Não,Não,Não,Sim,Baixa,Não,Não,Sim,Não,Moderado,Não,Baixo,Não,Baixo,Sem Risco,40,Médio Risco
+Carolina Moreira,56,50-59 anos,Feminino,78.2994918699187,1.76,27.116718587746625,25.277470257592555,Sobrepeso,96.5,Não,Não,Não,Não,Sim,Média,Sim,Não,Não,Não,Baixo,Sim,Alto,Não,Moderado,Risco,55,Médio Risco
+Pedro Ribeiro,60,60-69 anos,Feminino,62.6,1.69,21.9,21.918000070025563,Peso Normal,97.3,Não,Não,Sim,Não,Não,Alta,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,30,Médio Risco
+Felipe Dias,53,50-59 anos,Outro,86.3,1.58,34.6,34.56978048389681,Obesidade,102.2,Não,Não,Não,Não,Sim,Baixa,Não,Sim,Sim,Não,Moderado,Não,Moderado,Não,Moderado,Risco,65,Alto Risco
+Gabriel Silva,46,40-49 anos,Feminino,84.2,1.68,29.8,29.832766439909303,Sobrepeso,100.3,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Baixo,Sem Risco,5,Baixo Risco
+Paula Alves,43,40-49 anos,Feminino,85.4,1.67,30.6,30.621391946645637,Obesidade,96.2,Não,Não,Não,Não,Não,Baixa,Não,Sim,Não,Não,Alto,Não,Baixo,Sim,Alto,Sem Risco,30,Médio Risco
+Felipe Silva,21,18-29 anos,Feminino,68.5,1.71,23.4,23.42601142231798,Peso Normal,100.3,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Alto,Sem Risco,45,Médio Risco
+Gustavo Alves,56,50-59 anos,Feminino,97.9,1.73,32.7,32.71074877209396,Obesidade,95.6,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,15,Baixo Risco
+Paula Gomes,67,60-69 anos,Feminino,88.7,1.53,37.9,37.89140928702636,Obesidade,94.1,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Alto,Não,Alto,Não,Moderado,Risco,60,Alto Risco
+Rafael Ferreira,51,50-59 anos,Masculino,71.2,1.78,22.5,22.471910112359552,Peso Normal,100.2,Não,Não,Não,Não,Não,Baixa,Não,Sim,Sim,Sim,Moderado,Não,Alto,Não,Alto,Sem Risco,25,Baixo Risco
+Carlos Costa,33,30-39 anos,Feminino,62.0,1.67,22.2,22.23098712754133,Peso Normal,101.8,Não,Não,Sim,Não,Não,Média,Não,Sim,Não,Não,Baixo,Não,Baixo,Não,Baixo,Sem Risco,35,Médio Risco
+Tiago Nunes,49,40-49 anos,Masculino,64.8,1.67,23.2,23.23496719136577,Peso Normal,97.4,Não,Não,Sim,Não,Não,Baixa,Não,Não,Não,Não,Alto,Sim,Moderado,Não,Moderado,Sem Risco,0,Baixo Risco
+Carlos Ferreira,44,40-49 anos,Masculino,99.3,1.56,40.8,40.80374753451676,Obesidade,94.8,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,35,Médio Risco
+Fernanda Silva,47,40-49 anos,Masculino,94.5,1.8,29.2,29.166666666666664,Sobrepeso,97.7,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+Rafael Santos,31,30-39 anos,Feminino,95.7,1.91,26.2,26.232833529782628,Sobrepeso,98.1,Não,Não,Não,Não,Sim,Média,Sim,Não,Sim,Não,Moderado,Não,Baixo,Não,Baixo,Sem Risco,50,Médio Risco
+Lucas Araújo,75,70+ anos,Masculino,62.6,1.81,19.1,19.10808583376576,Peso Normal,97.0,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Risco,65,Alto Risco
+Tiago Ferreira,57,50-59 anos,Feminino,74.8,1.79,23.3,23.34508910458475,Peso Normal,96.7,Não,Não,Não,Não,Sim,Alta,Sim,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Risco,60,Alto Risco
+Gabriel Pereira,50,50-59 anos,Feminino,81.2,1.79,25.3,25.342529883586657,Sobrepeso,98.3,Sim,Não,Não,Não,Não,Média,Não,Não,Sim,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,35,Médio Risco
+Larissa Souza,60,60-69 anos,Outro,67.4,1.78,21.3,21.27256659512688,Peso Normal,97.3,Não,Não,Não,Não,Não,Baixa,Não,Sim,Não,Não,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,25,Baixo Risco
+Larissa Oliveira,55,50-59 anos,Masculino,107.9,1.63,40.6,40.61123866159811,Obesidade,95.0,Não,Sim,Não,Não,Sim,Média,Não,Sim,Não,Não,Moderado,Não,Moderado,Não,Baixo,Risco,80,Alto Risco
+Carolina Freitas,50,50-59 anos,Feminino,53.4,1.71,18.3,18.262029342361757,Abaixo do Peso,99.6,Sim,Não,Não,Não,Não,Baixa,Não,Sim,Sim,Sim,Baixo,Não,Moderado,Não,Baixo,Sem Risco,35,Médio Risco
+André Martins,43,40-49 anos,Feminino,64.1,1.56,26.3,26.339579224194605,Sobrepeso,94.5,Não,Não,Não,Não,Não,Média,Sim,Sim,Não,Sim,Baixo,Não,Moderado,Não,Moderado,Risco,50,Médio Risco
+Luiza Alves,22,18-29 anos,Masculino,81.4,1.8,25.1,25.123456790123456,Sobrepeso,97.3,Não,Sim,Não,Não,Sim,Média,Não,Não,Não,Não,Baixo,Sim,Moderado,Não,Moderado,Sem Risco,50,Médio Risco
+Luiza Silva,52,50-59 anos,Feminino,78.2994918699187,1.56,27.116718587746625,32.17434741531833,Obesidade,97.5,Não,Não,Não,Não,Não,Baixa,Não,Sim,Sim,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,35,Médio Risco
+Fernanda Santos,46,40-49 anos,Feminino,108.7,1.7,37.6,37.61245674740485,Obesidade,99.5,Não,Não,Não,Não,Não,Alta,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,35,Médio Risco
+Felipe Oliveira,29,18-29 anos,Feminino,67.7,1.54,28.5,28.54612919547985,Sobrepeso,96.0,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,5,Baixo Risco
+Lucas Ribeiro,54,50-59 anos,Masculino,90.3,1.66,32.8,32.76963274785891,Obesidade,94.9,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,40,Médio Risco
+Maria Pereira,55,50-59 anos,Feminino,86.0,1.78,27.1,27.143037495265748,Sobrepeso,96.1,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Sim,Moderado,Não,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Felipe Souza,60,60-69 anos,Feminino,78.4,1.68,27.8,27.777777777777786,Sobrepeso,96.2,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Moderado,Sim,Alto,Não,Baixo,Sem Risco,35,Médio Risco
+Gustavo Ribeiro,18,18-29 anos,Feminino,60.0,1.49,27.0,27.025809648214047,Sobrepeso,99.4,Não,Não,Não,Não,Não,Baixa,Não,Não,Sim,Não,Moderado,Não,Baixo,Sim,Moderado,Sem Risco,5,Baixo Risco
+Gabriel Freitas,46,40-49 anos,Masculino,81.4,1.7,28.2,28.16608996539793,Sobrepeso,95.9,Sim,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Alto,Não,Moderado,Sem Risco,35,Médio Risco
+Mariana Dias,57,50-59 anos,Masculino,67.2,1.67,24.1,24.095521531786726,Peso Normal,95.6,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Baixo,Sim,Alto,Sem Risco,5,Baixo Risco
+Rafael Dias,35,30-39 anos,Masculino,78.1,1.67,28.0,28.00387249453189,Sobrepeso,95.8,Não,Sim,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Sim,Alto,Não,Baixo,Sem Risco,5,Baixo Risco
+Larissa Nunes,45,40-49 anos,Feminino,74.7,1.63,28.1,28.11547291956792,Sobrepeso,97.5,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Baixo,Sem Risco,35,Médio Risco
+Pedro Araújo,34,30-39 anos,Feminino,73.1,1.77,23.3,23.33301414025344,Peso Normal,96.0,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Moderado,Sem Risco,0,Baixo Risco
+Gabriel Souza,49,40-49 anos,Feminino,82.8,1.85,24.2,24.192841490138782,Peso Normal,95.6,Sim,Não,Não,Não,Sim,Baixa,Não,Não,Sim,Não,Baixo,Não,Baixo,Não,Alto,Sem Risco,45,Médio Risco
+Camila Araújo,32,30-39 anos,Outro,69.4,1.44,33.5,33.46836419753087,Obesidade,93.3,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Alto,Não,Alto,Sim,Baixo,Sem Risco,35,Médio Risco
+Rafael Gomes,62,60-69 anos,Outro,89.3,1.59,35.3,35.32296981923183,Obesidade,94.9,Não,Não,Não,Sim,Não,Média,Não,Não,Sim,Não,Alto,Não,Moderado,Não,Baixo,Risco,45,Médio Risco
+André Silva,69,60-69 anos,Feminino,86.1,1.74,28.4,28.438367023384856,Sobrepeso,98.6,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Alto,Sem Risco,30,Médio Risco
+Camila Santos,78,70+ anos,Feminino,72.5,1.64,27.0,26.95568114217728,Sobrepeso,98.4,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Alto,Não,Baixo,Sem Risco,45,Médio Risco
+Carolina Araújo,68,60-69 anos,Masculino,106.9,1.63,40.2,40.23486017539238,Obesidade,93.3,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Alto,Não,Baixo,Não,Baixo,Sem Risco,45,Médio Risco
+Carlos Ribeiro,19,18-29 anos,Feminino,66.6,1.69,23.3,23.318511256608662,Peso Normal,97.1,Não,Sim,Não,Não,Não,Baixa,Não,Não,Não,Sim,Moderado,Não,Baixo,Não,Baixo,Sem Risco,0,Baixo Risco
+Felipe Araújo,70,70+ anos,Feminino,50.2,1.77,16.0,16.0234926106802,Abaixo do Peso,97.1,Sim,Não,Não,Não,Sim,Baixa,Não,Não,Sim,Não,Baixo,Sim,Moderado,Sim,Moderado,Risco,55,Médio Risco
+Larissa Ferreira,45,40-49 anos,Feminino,55.5,1.63,20.9,20.88900598441793,Peso Normal,97.4,Não,Não,Não,Sim,Não,Média,Não,Não,Não,Não,Alto,Não,Alto,Não,Moderado,Sem Risco,15,Baixo Risco
+Felipe Moreira,71,70+ anos,Feminino,83.7,1.73,28.0,27.966186641718732,Sobrepeso,99.5,Sim,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Sim,Moderado,Não,Moderado,Sem Risco,45,Médio Risco
+Gabriel Nunes,53,50-59 anos,Masculino,53.3,1.75,17.4,17.40408163265306,Abaixo do Peso,97.7,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Alto,Não,Alto,Sem Risco,5,Baixo Risco
+Fernanda Ferreira,36,30-39 anos,Feminino,78.7,1.75,25.7,25.697959183673472,Sobrepeso,96.95772442588726,Não,Não,Não,Não,Sim,Baixa,Não,Não,Sim,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,35,Médio Risco
+Lucas Moura,52,50-59 anos,Feminino,72.1,1.6,28.2,28.164062499999996,Sobrepeso,92.5,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,45,Médio Risco
+Gabriel Moreira,52,50-59 anos,Outro,81.5,1.79,25.4,25.43615992010237,Sobrepeso,100.4,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Baixo,Sem Risco,10,Baixo Risco
+Maria Gomes,64,60-69 anos,Outro,60.9,1.62,23.2,23.205304069501597,Peso Normal,93.2,Não,Não,Não,Sim,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Risco,20,Baixo Risco
+Gustavo Lima,67,60-69 anos,Masculino,88.2,1.6,34.5,34.45312499999999,Obesidade,94.4,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Sim,Moderado,Não,Moderado,Não,Moderado,Sem Risco,30,Médio Risco
+Lucas Nunes,24,18-29 anos,Feminino,61.5,1.69,21.5,21.532859493715208,Peso Normal,98.3,Sim,Não,Não,Não,Não,Alta,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,40,Médio Risco
+João Lima,18,18-29 anos,Masculino,68.6,1.73,22.9,22.920912827023955,Peso Normal,102.1,Sim,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Alto,Não,Baixo,Sim,Moderado,Risco,60,Alto Risco
+Camila Souza,36,30-39 anos,Masculino,70.4,1.53,30.1,30.07390319962408,Obesidade,98.4,Não,Não,Não,Não,Sim,Baixa,Sim,Não,Não,Não,Alto,Sim,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Felipe Pereira,60,60-69 anos,Masculino,75.3,1.62,28.7,28.692272519433008,Sobrepeso,92.1,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Baixo,Sim,Moderado,Não,Baixo,Risco,75,Alto Risco
+Beatriz Rodrigues,69,60-69 anos,Feminino,91.1,1.61,35.1,35.14524902588634,Obesidade,96.95772442588726,Não,Não,Sim,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Alto,Não,Moderado,Sem Risco,35,Médio Risco
+André Barbosa,40,40-49 anos,Masculino,72.1,1.73,24.1,24.09034715493334,Peso Normal,98.6,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Sim,Alto,Não,Alto,Sem Risco,0,Baixo Risco
+Carolina Alves,41,40-49 anos,Masculino,67.0,1.64,24.9,24.91076740035693,Peso Normal,94.3,Não,Não,Não,Não,Não,Média,Não,Não,Não,Sim,Baixo,Não,Moderado,Não,Moderado,Sem Risco,25,Baixo Risco
+Rafael Silva,53,50-59 anos,Feminino,75.6,1.58,30.3,30.28360839609036,Obesidade,99.1,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Alto,Não,Moderado,Sem Risco,30,Médio Risco
+Fernanda Moreira,79,70+ anos,Feminino,87.8,1.55,36.5,36.54526534859521,Obesidade,98.4,Não,Não,Não,Sim,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,20,Baixo Risco
+Beatriz Dias,59,50-59 anos,Outro,58.9,1.59,23.3,23.2981290297061,Peso Normal,96.95772442588726,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Moderado,Sim,Moderado,Não,Baixo,Sem Risco,30,Médio Risco
+Tiago Rodrigues,49,40-49 anos,Feminino,65.0,1.71,22.2,22.229061933586404,Peso Normal,96.7,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Alto,Sim,Moderado,Não,Baixo,Sem Risco,15,Baixo Risco
+Mariana Freitas,46,40-49 anos,Feminino,87.9,1.62,33.5,33.493369913123,Obesidade,96.95772442588726,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Carlos Freitas,28,18-29 anos,Masculino,77.1,1.72,26.1,26.06138453217956,Sobrepeso,97.8,Não,Não,Não,Não,Não,Baixa,Não,Não,Sim,Sim,Alto,Não,Moderado,Não,Baixo,Sem Risco,5,Baixo Risco
+Maria Dias,36,30-39 anos,Masculino,80.0,1.69,28.0,28.01022373166206,Sobrepeso,96.3,Não,Sim,Sim,Não,Não,Média,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,20,Baixo Risco
+Luiza Costa,37,30-39 anos,Feminino,65.7,1.59,26.0,25.98789604841581,Sobrepeso,96.0,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Alto,Sem Risco,50,Médio Risco
+André Nunes,24,18-29 anos,Masculino,98.0,1.53,41.9,41.86424024947669,Obesidade,94.2,Não,Não,Não,Não,Não,Baixa,Sim,Não,Sim,Não,Baixo,Não,Baixo,Não,Alto,Sem Risco,20,Baixo Risco
+Rafael Araújo,53,50-59 anos,Feminino,94.4,1.5,42.0,41.95555555555556,Obesidade,99.5,Não,Não,Não,Não,Não,Alta,Não,Não,Sim,Não,Alto,Sim,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Lucas Alves,54,50-59 anos,Outro,62.9,1.51,27.6,27.5865093636244,Sobrepeso,96.8,Não,Não,Não,Não,Não,Alta,Sim,Não,Não,Não,Baixo,Não,Alto,Não,Moderado,Sem Risco,35,Médio Risco
+Paula Rodrigues,53,50-59 anos,Outro,64.8,1.48,29.6,29.5836376917458,Sobrepeso,91.4,Sim,Não,Não,Não,Não,Alta,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Baixo,Risco,60,Alto Risco
+Beatriz Ribeiro,18,18-29 anos,Feminino,81.5,1.78,25.7,25.72276227749021,Sobrepeso,102.1,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,5,Baixo Risco
+Fernanda Barbosa,69,60-69 anos,Masculino,50.7,1.64,18.9,18.850386674598457,Peso Normal,97.2,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Moderado,Sim,Baixo,Sem Risco,10,Baixo Risco
+Maria Ferreira,46,40-49 anos,Masculino,78.5,1.77,25.1,25.056656771681187,Sobrepeso,96.1,Sim,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Alto,Não,Baixo,Não,Alto,Sem Risco,50,Médio Risco
+Tiago Lima,59,50-59 anos,Masculino,76.6,1.7,26.5,26.505190311418687,Sobrepeso,94.1,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Moderado,Não,Alto,Não,Baixo,Sem Risco,20,Baixo Risco
+Mariana Rodrigues,49,40-49 anos,Feminino,97.8,1.72,33.1,33.05840995132505,Obesidade,94.3,Não,Não,Não,Não,Não,Média,Sim,Não,Sim,Não,Alto,Não,Baixo,Sim,Moderado,Sem Risco,35,Médio Risco
+Carlos Souza,41,40-49 anos,Feminino,68.9,1.77,22.0,21.992403204698523,Peso Normal,93.3,Não,Não,Não,Não,Sim,Baixa,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,40,Médio Risco
+Pedro Costa,53,50-59 anos,Masculino,102.3,1.74,33.8,33.78913991280222,Obesidade,93.0,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,50,Médio Risco
+Gabriel Lima,44,40-49 anos,Masculino,69.9,1.78,22.1,22.06160838277995,Peso Normal,94.0,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Moderado,Sim,Moderado,Não,Alto,Risco,65,Alto Risco
+Rafael Lima,47,40-49 anos,Feminino,76.3,1.83,22.8,22.7836005852668,Peso Normal,97.3,Não,Não,Não,Sim,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,30,Médio Risco
+Luiza Souza,45,40-49 anos,Masculino,98.3,1.56,40.4,40.392833662064426,Obesidade,101.6,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Alto,Não,Baixo,Não,Alto,Sem Risco,10,Baixo Risco
+Lucas Silva,29,18-29 anos,Feminino,78.9,1.63,29.7,29.696262561631983,Sobrepeso,91.6,Não,Não,Não,Não,Não,Alta,Não,Não,Sim,Sim,Baixo,Não,Moderado,Sim,Alto,Risco,40,Médio Risco
+Tiago Gomes 288,48,40-49 anos,Feminino,69.4,1.59,27.5,27.45144574977256,Sobrepeso,98.5,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Alto,Risco,60,Alto Risco
+Maria Lima,45,40-49 anos,Masculino,38.9,1.65,14.3,14.288337924701562,Abaixo do Peso,98.6,Não,Não,Não,Não,Não,Baixa,Sim,Sim,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,20,Baixo Risco
+André Dias,20,18-29 anos,Feminino,87.3,1.51,38.3,38.28779439498268,Obesidade,96.9,Não,Sim,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,10,Baixo Risco
+Carolina Santos,55,50-59 anos,Feminino,80.5,1.58,32.2,32.24643486620733,Obesidade,96.7,Não,Sim,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,30,Médio Risco
+Gustavo Barbosa,38,30-39 anos,Feminino,62.2,1.67,22.3,22.302699989243077,Peso Normal,95.0,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Baixo,Sim,Moderado,Sem Risco,15,Baixo Risco
+Carolina Dias,64,60-69 anos,Feminino,56.3,1.76,18.2,18.175361570247933,Abaixo do Peso,95.2,Sim,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,25,Baixo Risco
+Gustavo Freitas,70,70+ anos,Feminino,75.5,1.67,27.1,27.071605292409195,Sobrepeso,95.5,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,30,Médio Risco
+Camila Gomes,48,40-49 anos,Outro,61.7,1.71,21.1,21.10050955849664,Peso Normal,93.3,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Moderado,Não,Alto,Não,Baixo,Risco,55,Médio Risco
+Pedro Oliveira,44,40-49 anos,Masculino,44.9,1.68,15.9,15.908446712018142,Abaixo do Peso,98.0,Não,Não,Sim,Não,Não,Baixa,Sim,Não,Sim,Não,Moderado,Sim,Moderado,Não,Baixo,Sem Risco,0,Baixo Risco
+Lucas Moreira,35,30-39 anos,Feminino,79.6,1.67,28.5,28.54171895729499,Sobrepeso,97.8,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,5,Baixo Risco
+Ana Barbosa,74,70+ anos,Outro,88.2,1.7,30.5,30.51903114186852,Obesidade,96.6,Não,Não,Não,Não,Sim,Média,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Baixo,Risco,65,Alto Risco
+Tiago Alves,28,18-29 anos,Masculino,44.0,1.67,15.8,15.776829574384166,Abaixo do Peso,100.1,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Sim,Moderado,Não,Baixo,Sem Risco,15,Baixo Risco
+Carolina Ribeiro,54,50-59 anos,Feminino,39.5,1.69,13.8,13.830047967508142,Abaixo do Peso,99.5,Não,Sim,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,5,Baixo Risco
+Fernanda Gomes,46,40-49 anos,Masculino,51.7,1.62,19.7,19.699740893156527,Peso Normal,97.2,Não,Não,Não,Não,Não,Alta,Não,Não,Sim,Não,Moderado,Sim,Baixo,Não,Moderado,Sem Risco,25,Baixo Risco
+Lucas Dias,64,60-69 anos,Masculino,73.6,1.66,26.7,26.709246625054437,Sobrepeso,98.0,Não,Não,Não,Sim,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Risco,45,Médio Risco
+Carlos Nunes,80,70+ anos,Outro,58.8,1.62,22.4,22.405121170553265,Peso Normal,98.5,Sim,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+André Ferreira,71,70+ anos,Outro,86.0,1.63,32.4,32.36854981369265,Obesidade,103.4,Não,Não,Não,Não,Sim,Baixa,Sim,Não,Não,Sim,Moderado,Não,Alto,Não,Moderado,Risco,50,Médio Risco
+Carolina Santos 325,45,40-49 anos,Feminino,78.5,1.86,22.7,22.690484449069253,Peso Normal,94.4,Sim,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Baixo,Risco,80,Alto Risco
+Gabriel Souza 327,58,50-59 anos,Outro,72.5,1.85,21.2,21.18334550766983,Peso Normal,98.1,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Sim,Baixo,Sim,Moderado,Não,Baixo,Risco,35,Médio Risco
+Luiza Lima,29,18-29 anos,Feminino,94.2,1.6,36.8,36.79687499999999,Obesidade,96.0,Não,Sim,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,25,Baixo Risco
+Pedro Martins,78,70+ anos,Masculino,85.8,1.67,30.8,30.764817670049123,Obesidade,92.3,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,30,Médio Risco
+Gabriel Dias,55,50-59 anos,Outro,75.6,1.73,25.3,25.25978148284273,Sobrepeso,100.5,Não,Não,Não,Não,Não,Média,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,25,Baixo Risco
+Camila Ferreira,49,40-49 anos,Masculino,62.4,1.74,20.6,20.610384462940942,Peso Normal,99.4,Não,Sim,Não,Não,Não,Baixa,Não,Sim,Não,Não,Baixo,Não,Moderado,Não,Alto,Sem Risco,20,Baixo Risco
+Mariana Barbosa,28,18-29 anos,Masculino,64.1,1.69,22.4,22.443191764994225,Peso Normal,95.8,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,15,Baixo Risco
+Gustavo Ferreira,45,40-49 anos,Feminino,69.0,1.52,29.9,29.864958448753463,Sobrepeso,96.6,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Baixo,Sem Risco,5,Baixo Risco
+Beatriz Lima,35,30-39 anos,Masculino,50.9,1.73,17.0,17.006916368739347,Abaixo do Peso,97.7,Não,Não,Não,Não,Não,Baixa,Não,Não,Sim,Não,Baixo,Não,Alto,Não,Baixo,Sem Risco,0,Baixo Risco
+Pedro Pereira,55,50-59 anos,Feminino,44.2,1.73,14.8,14.768284941027098,Abaixo do Peso,95.8,Sim,Sim,Não,Não,Não,Média,Sim,Sim,Não,Não,Baixo,Não,Baixo,Não,Baixo,Risco,55,Médio Risco
+Fernanda Ribeiro,66,60-69 anos,Feminino,78.2994918699187,1.73,27.116718587746625,26.161746757298506,Sobrepeso,93.1,Não,Não,Sim,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Alto,Sem Risco,25,Baixo Risco
+André Oliveira,56,50-59 anos,Feminino,54.7,1.84,16.2,16.156663516068054,Abaixo do Peso,98.2,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,20,Baixo Risco
+Gabriel Oliveira,67,60-69 anos,Outro,63.7,1.75,20.8,20.8,Peso Normal,98.2,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,25,Baixo Risco
+Lucas Freitas,28,18-29 anos,Masculino,89.2,1.65,32.8,32.764003673094585,Obesidade,95.9,Não,Sim,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,25,Baixo Risco
+André Rodrigues 365,40,40-49 anos,Feminino,103.4,1.84,30.5,30.541115311909262,Obesidade,93.7,Não,Não,Não,Sim,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+Lucas Pereira,69,60-69 anos,Masculino,92.9,1.65,34.1,34.12304866850322,Obesidade,92.1,Sim,Não,Não,Sim,Não,Baixa,Sim,Não,Não,Não,Alto,Não,Baixo,Não,Moderado,Risco,45,Médio Risco
+Felipe Santos,44,40-49 anos,Feminino,98.2,1.83,29.3,29.323061303711665,Sobrepeso,95.8,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Sim,Moderado,Não,Moderado,Sem Risco,20,Baixo Risco
+Felipe Freitas,43,40-49 anos,Feminino,77.2,1.72,26.1,26.095186587344514,Sobrepeso,98.0,Sim,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Risco,65,Alto Risco
+Carlos Rodrigues,62,60-69 anos,Feminino,49.1,1.76,15.9,15.85098140495868,Abaixo do Peso,97.8,Não,Sim,Não,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,40,Médio Risco
+Paula Souza,46,40-49 anos,Masculino,71.0,1.84,21.0,20.97117202268431,Peso Normal,96.5,Não,Não,Não,Sim,Não,Baixa,Não,Não,Não,Não,Alto,Não,Baixo,Não,Moderado,Sem Risco,0,Baixo Risco
+Fernanda Oliveira,59,50-59 anos,Feminino,94.3,1.7,32.6,32.62975778546713,Obesidade,99.3,Não,Não,Não,Não,Sim,Baixa,Não,Não,Sim,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,45,Médio Risco
+Mariana Martins,45,40-49 anos,Feminino,88.8,1.86,25.7,25.66770724939299,Sobrepeso,96.1,Sim,Não,Não,Não,Sim,Média,Não,Não,Sim,Não,Moderado,Sim,Moderado,Não,Alto,Risco,65,Alto Risco
+Larissa Lima,36,30-39 anos,Feminino,62.9,1.6,24.6,24.5703125,Peso Normal,94.4,Não,Não,Não,Não,Não,Baixa,Não,Sim,Não,Não,Baixo,Não,Baixo,Não,Baixo,Sem Risco,30,Médio Risco
+Felipe Freitas 388,30,30-39 anos,Masculino,113.5,1.83,33.9,33.891725641255334,Obesidade,94.6,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Sim,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,20,Baixo Risco
+Paula Freitas,30,30-39 anos,Masculino,85.1,1.88,24.1,24.077636939791763,Peso Normal,96.3,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,0,Baixo Risco
+Fernanda Alves,56,50-59 anos,Masculino,68.7,1.62,26.2,26.17741197988111,Sobrepeso,98.0,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Baixo,Sim,Moderado,Sem Risco,10,Baixo Risco
+Pedro Souza,58,50-59 anos,Feminino,59.6,1.7,20.6,20.622837370242216,Peso Normal,94.7,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Sim,Baixo,Não,Baixo,Não,Moderado,Sem Risco,15,Baixo Risco
+Carolina Moreira 394,50,50-59 anos,Feminino,62.0,1.79,19.4,19.350207546580943,Peso Normal,95.3,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Risco,55,Médio Risco
+Lucas Ferreira,39,30-39 anos,Feminino,97.3,1.6,38.0,38.00781249999999,Obesidade,96.95772442588726,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Sim,Alto,Não,Moderado,Não,Alto,Sem Risco,25,Baixo Risco
+André Rodrigues,39,30-39 anos,Masculino,55.0,1.77,17.6,17.555619394171533,Abaixo do Peso,97.0,Não,Não,Não,Sim,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,0,Baixo Risco
+Pedro Rodrigues,18,18-29 anos,Masculino,83.4,1.55,34.7,34.71383975026014,Obesidade,98.6,Sim,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Alto,Não,Moderado,Sim,Baixo,Sem Risco,25,Baixo Risco
+Pedro Moura,57,50-59 anos,Feminino,61.5,1.67,22.1,22.05170497328696,Peso Normal,97.2,Não,Sim,Não,Não,Sim,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Sim,Moderado,Sem Risco,50,Médio Risco
+Maria Costa,19,18-29 anos,Feminino,55.2,1.73,18.4,18.44364997159945,Abaixo do Peso,97.2,Não,Não,Não,Não,Não,Média,Não,Não,Não,Sim,Baixo,Não,Moderado,Não,Moderado,Sem Risco,15,Baixo Risco
+Fernanda Rodrigues,45,40-49 anos,Masculino,97.5,1.76,31.5,31.47598140495868,Obesidade,98.4,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Alto,Sem Risco,40,Médio Risco
+Camila Oliveira,29,18-29 anos,Masculino,88.8,1.73,29.7,29.67021951952955,Sobrepeso,96.2,Sim,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Baixo,Não,Baixo,Não,Moderado,Sem Risco,35,Médio Risco
+Paula Ferreira,61,60-69 anos,Masculino,87.6,1.68,31.0,31.0374149659864,Obesidade,99.3,Sim,Não,Não,Sim,Sim,Média,Não,Não,Sim,Não,Moderado,Sim,Baixo,Não,Baixo,Risco,80,Alto Risco
+Gabriel Ferreira,44,40-49 anos,Outro,77.0,1.61,29.7,29.705644072373747,Sobrepeso,96.1,Sim,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Risco,75,Alto Risco
+Beatriz Freitas,39,30-39 anos,Feminino,49.6,1.76,16.0,16.01239669421488,Abaixo do Peso,97.8,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Moderado,Sem Risco,25,Baixo Risco
+Maria Oliveira,43,40-49 anos,Outro,89.6,1.77,28.6,28.599699958504896,Sobrepeso,92.0,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,40,Médio Risco
+Beatriz Martins,68,60-69 anos,Masculino,63.2,1.77,20.2,20.173002649302564,Peso Normal,95.8,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Alto,Sem Risco,40,Médio Risco
+Beatriz Moura,60,60-69 anos,Masculino,72.3,1.82,21.8,21.82707402487622,Peso Normal,101.8,Não,Não,Não,Sim,Não,Alta,Não,Não,Não,Sim,Moderado,Não,Moderado,Não,Baixo,Risco,30,Médio Risco
+Mariana Souza,68,60-69 anos,Masculino,58.6,1.71,20.0,20.040354297048665,Peso Normal,93.7,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Alto,Sim,Moderado,Não,Baixo,Sem Risco,35,Médio Risco
+Rafael Ribeiro,60,60-69 anos,Feminino,62.2,1.78,19.6,19.631359676808483,Peso Normal,96.0,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+Carolina Ferreira,48,40-49 anos,Feminino,112.8,1.67,40.4,40.44605399978486,Obesidade,103.6,Sim,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Alto,Não,Moderado,Sem Risco,40,Médio Risco
+Pedro Gomes,22,18-29 anos,Masculino,66.7,1.69,23.4,23.35352403627324,Peso Normal,94.5,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Alto,Não,Baixo,Sem Risco,10,Baixo Risco
+Ana Costa,40,40-49 anos,Feminino,91.4,1.69,32.0,32.00168061342391,Obesidade,97.6,Não,Não,Não,Não,Não,Baixa,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,10,Baixo Risco
+Lucas Gomes,34,30-39 anos,Feminino,75.6,1.68,26.8,26.78571428571429,Sobrepeso,96.9,Não,Não,Não,Não,Não,Alta,Sim,Não,Não,Não,Moderado,Não,Alto,Não,Moderado,Sem Risco,30,Médio Risco
+Ana Nunes,51,50-59 anos,Masculino,65.6,1.76,21.2,21.17768595041322,Peso Normal,90.9,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,15,Baixo Risco
+André Pereira,28,18-29 anos,Masculino,73.2,1.7,25.3,25.328719723183397,Sobrepeso,100.4,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,5,Baixo Risco
+Pedro Santos,62,60-69 anos,Feminino,63.7,1.76,20.6,20.564307851239672,Peso Normal,95.9,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Alto,Não,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Carlos Dias,53,50-59 anos,Masculino,76.6,1.8,23.6,23.64197530864197,Peso Normal,95.2,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Sim,Alto,Não,Baixo,Não,Moderado,Sem Risco,30,Médio Risco
+Fernanda Moura,41,40-49 anos,Masculino,61.0,1.75,19.9,19.918367346938776,Peso Normal,99.6,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Sim,Moderado,Não,Moderado,Sem Risco,0,Baixo Risco
+Gabriel Rodrigues,59,50-59 anos,Masculino,89.9,1.85,26.3,26.26734842951059,Sobrepeso,96.3,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,55,Médio Risco
+Gustavo Nunes,37,30-39 anos,Feminino,83.7,1.82,25.3,25.268687356599443,Sobrepeso,97.1,Não,Não,Não,Não,Sim,Média,Não,Não,Sim,Não,Baixo,Não,Alto,Não,Moderado,Sem Risco,50,Médio Risco
+Fernanda Araújo,61,60-69 anos,Feminino,71.6,1.55,29.8,29.80228928199791,Sobrepeso,100.2,Sim,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Risco,60,Alto Risco
+Fernanda Moreira 469,48,40-49 anos,Masculino,86.3,1.73,28.8,28.83490928530856,Sobrepeso,93.6,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Moderado,Não,Alto,Não,Alto,Sem Risco,15,Baixo Risco
+Gustavo Rodrigues,35,30-39 anos,Masculino,83.7,1.62,31.9,31.893004115226333,Obesidade,94.9,Não,Não,Não,Não,Não,Baixa,Não,Não,Sim,Sim,Alto,Não,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+Beatriz Gomes,41,40-49 anos,Outro,73.4,1.88,20.8,20.76731552738796,Peso Normal,92.7,Não,Não,Não,Não,Sim,Baixa,Sim,Não,Não,Não,Moderado,Não,Alto,Não,Moderado,Sem Risco,40,Médio Risco
+Carlos Silva,41,40-49 anos,Outro,65.9,1.85,19.3,19.25493060628196,Peso Normal,91.9,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Alto,Sem Risco,25,Baixo Risco
+Rafael Freitas,61,60-69 anos,Feminino,78.2994918699187,1.77,27.116718587746625,24.992655964096745,Peso Normal,97.6,Não,Não,Não,Não,Não,Alta,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,35,Médio Risco
+Rafael Moreira,42,40-49 anos,Feminino,69.5,1.66,25.2,25.22136739730005,Sobrepeso,96.95772442588726,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Sim,Moderado,Não,Moderado,Não,Alto,Sem Risco,50,Médio Risco
+Fernanda Costa,55,50-59 anos,Feminino,93.4,1.77,29.8,29.812633662102204,Sobrepeso,92.5,Sim,Não,Não,Não,Não,Baixa,Não,Sim,Não,Não,Baixo,Não,Moderado,Não,Moderado,Risco,55,Médio Risco
+Gabriel Araújo,50,50-59 anos,Feminino,77.6,1.66,28.2,28.160836115546523,Sobrepeso,98.8,Não,Não,Não,Sim,Sim,Alta,Não,Não,Não,Não,Alto,Não,Alto,Não,Alto,Risco,60,Alto Risco
+Fernanda Souza,42,40-49 anos,Outro,79.6,1.68,28.2,28.202947845804992,Sobrepeso,94.2,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,45,Médio Risco
+Paula Ribeiro,35,30-39 anos,Feminino,71.9,1.52,31.1,31.12015235457064,Obesidade,94.0,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,35,Médio Risco
+Mariana Santos,45,40-49 anos,Feminino,60.2,1.74,19.9,19.883736292773158,Peso Normal,97.6,Sim,Não,Não,Não,Não,Média,Não,Não,Não,Sim,Moderado,Não,Baixo,Não,Baixo,Sem Risco,30,Médio Risco
+João Moreira,42,40-49 anos,Masculino,93.1,1.73,31.1,31.10695312238965,Obesidade,95.6,Sim,Não,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Baixo,Sem Risco,40,Médio Risco
+Pedro Dias,68,60-69 anos,Masculino,94.9,1.76,30.6,30.636621900826448,Obesidade,96.8,Sim,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,50,Médio Risco
+Maria Martins,44,40-49 anos,Masculino,116.0,1.68,41.1,41.09977324263039,Obesidade,90.9,Sim,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,35,Médio Risco
+Fernanda Santos 513,64,60-69 anos,Masculino,77.0,1.74,25.4,25.43268595587264,Sobrepeso,93.3,Não,Não,Não,Sim,Não,Alta,Não,Não,Não,Não,Moderado,Sim,Moderado,Não,Baixo,Risco,50,Médio Risco
+Ana Gomes,54,50-59 anos,Feminino,84.0,1.71,28.7,28.726787729557817,Sobrepeso,96.4,Não,Não,Não,Não,Não,Média,Não,Não,Não,Sim,Moderado,Não,Moderado,Não,Alto,Sem Risco,25,Baixo Risco
+Rafael Pereira 517,32,30-39 anos,Feminino,99.4,1.73,33.2,33.21193491262655,Obesidade,97.8,Sim,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Alto,Sem Risco,40,Médio Risco
+Camila Nunes,69,60-69 anos,Outro,68.4,1.69,23.9,23.948741290571064,Peso Normal,99.0,Não,Não,Não,Não,Não,Média,Sim,Não,Sim,Não,Baixo,Não,Baixo,Não,Moderado,Sem Risco,25,Baixo Risco
+Ana Pereira,35,30-39 anos,Feminino,71.9,1.77,22.9,22.94998244438061,Peso Normal,96.0,Sim,Não,Não,Não,Sim,Média,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Alto,Risco,60,Alto Risco
+Gabriel Alves 522,31,30-39 anos,Outro,75.9,1.67,27.2,27.215031015812688,Sobrepeso,90.8,Sim,Sim,Sim,Não,Não,Baixa,Não,Não,Sim,Não,Moderado,Não,Moderado,Não,Baixo,Risco,30,Médio Risco
+Camila Moreira,60,60-69 anos,Feminino,74.1,1.71,25.3,25.341130604288495,Sobrepeso,95.0,Não,Não,Não,Não,Não,Baixa,Sim,Não,Sim,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,10,Baixo Risco
+André Moura,38,30-39 anos,Feminino,82.1,1.84,24.2,24.24976370510397,Peso Normal,98.4,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Sim,Baixo,Sim,Moderado,Não,Moderado,Sem Risco,0,Baixo Risco
+Tiago Araújo,28,18-29 anos,Feminino,55.6,1.68,19.7,19.699546485260772,Peso Normal,102.6,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Moderado,Sem Risco,55,Médio Risco
+Gustavo Oliveira,38,30-39 anos,Masculino,92.8,1.74,30.7,30.65134099616858,Obesidade,99.3,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,55,Médio Risco
+Beatriz Souza,33,30-39 anos,Outro,68.2,1.61,26.3,26.31071332124532,Sobrepeso,98.9,Não,Não,Não,Não,Sim,Média,Sim,Não,Sim,Não,Alto,Não,Baixo,Não,Baixo,Sem Risco,50,Médio Risco
+André Lima,58,50-59 anos,Feminino,63.8,1.71,21.8,21.818679251735578,Peso Normal,96.95772442588726,Não,Não,Não,Sim,Não,Média,Não,Não,Não,Não,Baixo,Sim,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+João Silva,56,50-59 anos,Feminino,80.2,1.75,26.2,26.187755102040818,Sobrepeso,94.3,Não,Não,Não,Não,Sim,Média,Sim,Não,Sim,Não,Moderado,Não,Alto,Sim,Baixo,Risco,65,Alto Risco
+Paula Barbosa,45,40-49 anos,Feminino,71.3,1.75,23.3,23.281632653061223,Peso Normal,96.6,Sim,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,30,Médio Risco
+Carolina Silva,41,40-49 anos,Masculino,84.8,1.63,31.9,31.916895630245776,Obesidade,93.4,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Baixo,Sem Risco,20,Baixo Risco
+Ana Freitas,40,40-49 anos,Masculino,75.3,1.72,25.5,25.452947539210385,Sobrepeso,103.6,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,5,Baixo Risco
+Paula Araújo,42,40-49 anos,Feminino,75.9,1.93,20.4,20.3763859432468,Peso Normal,92.8,Não,Sim,Não,Não,Não,Baixa,Sim,Não,Não,Não,Alto,Não,Moderado,Não,Moderado,Sem Risco,10,Baixo Risco
+Fernanda Lima,25,18-29 anos,Masculino,54.3,1.62,20.7,20.690443529949697,Peso Normal,103.1,Não,Não,Não,Não,Não,Baixa,Não,Não,Sim,Não,Baixo,Não,Baixo,Não,Alto,Sem Risco,0,Baixo Risco
+Larissa Costa,40,40-49 anos,Feminino,93.0,1.78,29.4,29.35235450069436,Sobrepeso,98.3,Não,Sim,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Baixo,Sem Risco,20,Baixo Risco
+Ana Araújo,36,30-39 anos,Feminino,63.9,1.62,24.3,24.34842249657064,Peso Normal,98.5,Não,Não,Não,Sim,Não,Alta,Sim,Não,Não,Não,Baixo,Não,Baixo,Não,Baixo,Sem Risco,25,Baixo Risco
+Larissa Moura,45,40-49 anos,Feminino,60.3,1.64,22.4,22.41969066032124,Peso Normal,98.9,Não,Não,Sim,Não,Não,Média,Sim,Não,Sim,Não,Alto,Não,Moderado,Não,Moderado,Sem Risco,15,Baixo Risco
+André Santos,55,50-59 anos,Masculino,82.7,1.76,26.7,26.69808884297521,Sobrepeso,95.6,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,10,Baixo Risco
+Maria Silva,55,50-59 anos,Feminino,58.1,1.82,17.5,17.54015215553677,Abaixo do Peso,92.6,Não,Não,Sim,Não,Sim,Média,Não,Não,Sim,Não,Baixo,Não,Baixo,Não,Moderado,Risco,60,Alto Risco
+Pedro Lima 589,30,30-39 anos,Feminino,99.3,1.81,30.3,30.310430084551754,Obesidade,99.3,Sim,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,55,Médio Risco
+Beatriz Santos,44,40-49 anos,Feminino,71.0,1.61,27.4,27.390918560240728,Sobrepeso,99.5,Sim,Não,Sim,Não,Sim,Alta,Sim,Não,Não,Não,Moderado,Não,Alto,Sim,Baixo,Risco,75,Alto Risco
+Larissa Silva 591,59,50-59 anos,Outro,89.7,1.78,28.3,28.3108193409923,Sobrepeso,92.7,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Risco,50,Médio Risco
+Paula Ferreira 593,52,50-59 anos,Outro,71.2,1.84,21.0,21.03024574669187,Peso Normal,95.5,Não,Não,Não,Sim,Sim,Alta,Não,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Risco,60,Alto Risco
+Mariana Costa,47,40-49 anos,Feminino,88.7,1.75,29.0,28.96326530612245,Sobrepeso,96.95772442588726,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+Luiza Oliveira,35,30-39 anos,Outro,91.2,1.68,32.3,32.312925170068034,Obesidade,97.2,Não,Não,Não,Não,Não,Alta,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,35,Médio Risco
+Paula Dias,44,40-49 anos,Masculino,60.1,1.59,23.8,23.772793797713696,Peso Normal,97.9,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,0,Baixo Risco
+Camila Pereira,54,50-59 anos,Outro,66.9,1.64,24.9,24.873587150505656,Peso Normal,101.9,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Sim,Alto,Não,Alto,Não,Baixo,Risco,60,Alto Risco
+Lucas Martins,46,40-49 anos,Masculino,92.7,1.83,27.7,27.680730986294005,Sobrepeso,92.8,Não,Sim,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Sim,Baixo,Sem Risco,15,Baixo Risco
+Pedro Silva,72,70+ anos,Feminino,85.7,1.77,27.4,27.35484694691819,Sobrepeso,95.4,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,15,Baixo Risco
+João Ferreira,38,30-39 anos,Masculino,56.0,1.7,19.4,19.377162629757787,Peso Normal,99.8,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,15,Baixo Risco
+Gustavo Pereira,71,70+ anos,Feminino,64.4,1.76,20.8,20.79028925619835,Peso Normal,97.0,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,10,Baixo Risco
+Camila Ribeiro,45,40-49 anos,Feminino,72.6,1.68,25.7,25.72278911564626,Sobrepeso,94.2,Não,Não,Não,Sim,Não,Média,Sim,Não,Sim,Não,Alto,Sim,Alto,Não,Baixo,Sem Risco,30,Médio Risco
+Larissa Gomes,44,40-49 anos,Outro,76.5,1.61,29.5,29.512750279696,Sobrepeso,96.1,Sim,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Alto,Não,Baixo,Sim,Alto,Sem Risco,45,Médio Risco
+Felipe Costa,36,30-39 anos,Feminino,75.5,1.76,24.4,24.37370867768595,Peso Normal,100.9,Não,Não,Não,Não,Sim,Média,Sim,Não,Não,Sim,Moderado,Não,Moderado,Não,Moderado,Sem Risco,45,Médio Risco
+Rafael Alves,51,50-59 anos,Feminino,69.2,1.6,27.0,27.03125,Sobrepeso,93.5,Não,Não,Não,Não,Sim,Baixa,Não,Não,Sim,Não,Baixo,Sim,Baixo,Não,Moderado,Sem Risco,50,Médio Risco
+Felipe Rodrigues,56,50-59 anos,Masculino,87.3,1.77,27.9,27.865555874748637,Sobrepeso,95.4,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,25,Baixo Risco
+Beatriz Silva,31,30-39 anos,Feminino,70.8,1.75,23.1,23.118367346938776,Peso Normal,90.9,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Alto,Sem Risco,10,Baixo Risco
+Tiago Souza,40,40-49 anos,Masculino,83.2,1.66,30.2,30.19306140223545,Obesidade,95.2,Não,Não,Não,Não,Não,Média,Não,Não,Sim,Não,Baixo,Sim,Moderado,Não,Baixo,Sem Risco,25,Baixo Risco
+Carolina Martins,18,18-29 anos,Masculino,106.5,1.7,36.9,36.85121107266436,Obesidade,98.1,Não,Não,Não,Não,Sim,Alta,Não,Não,Sim,Não,Baixo,Não,Moderado,Não,Moderado,Risco,65,Alto Risco
+Fernanda Freitas,54,50-59 anos,Masculino,85.3,1.71,29.2,29.171368968229544,Sobrepeso,98.5,Não,Não,Não,Não,Não,Baixa,Sim,Não,Sim,Não,Moderado,Não,Baixo,Não,Baixo,Sem Risco,10,Baixo Risco
+Camila Freitas,61,60-69 anos,Outro,63.6,1.7,22.0,22.006920415224915,Peso Normal,97.2,Não,Não,Não,Não,Não,Média,Não,Não,Sim,Não,Moderado,Não,Alto,Sim,Moderado,Sem Risco,25,Baixo Risco
+Paula Pereira,56,50-59 anos,Masculino,80.8,1.76,26.1,26.08471074380165,Sobrepeso,92.8,Sim,Não,Não,Sim,Não,Alta,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Risco,60,Alto Risco
+Gustavo Moreira,18,18-29 anos,Feminino,59.5,1.74,19.7,19.65253005681068,Peso Normal,101.0,Não,Não,Não,Não,Não,Baixa,Sim,Sim,Sim,Não,Moderado,Não,Moderado,Sim,Moderado,Sem Risco,20,Baixo Risco
+Larissa Pereira,51,50-59 anos,Masculino,67.1,1.65,24.6,24.646464646464647,Peso Normal,96.5,Não,Não,Não,Sim,Não,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Alto,Sem Risco,20,Baixo Risco
+Felipe Ribeiro,48,40-49 anos,Masculino,55.4,1.66,20.1,20.10451444331543,Peso Normal,98.3,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Moderado,Sem Risco,0,Baixo Risco
+Carlos Santos,62,60-69 anos,Feminino,92.2,1.8,28.5,28.456790123456788,Sobrepeso,96.1,Não,Sim,Não,Não,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Risco,45,Médio Risco
+Carlos Araújo,48,40-49 anos,Feminino,88.2,1.73,29.5,29.46974506331652,Sobrepeso,96.95772442588726,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+Felipe Moura 706,53,50-59 anos,Outro,54.3,1.72,18.4,18.35451595457004,Abaixo do Peso,96.7,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Alto,Não,Baixo,Não,Moderado,Risco,60,Alto Risco
+Luiza Ribeiro,65,60-69 anos,Feminino,68.6,1.68,24.3,24.30555555555556,Peso Normal,99.5,Não,Não,Não,Não,Sim,Alta,Não,Não,Não,Não,Moderado,Não,Alto,Não,Moderado,Risco,65,Alto Risco
+Rafael Oliveira,42,40-49 anos,Masculino,82.4,1.94,21.9,21.89393134233181,Peso Normal,96.9,Não,Não,Não,Não,Não,Média,Não,Não,Sim,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,15,Baixo Risco
+André Moura 713,44,40-49 anos,Feminino,79.3,1.75,25.9,25.89387755102041,Sobrepeso,95.8,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Baixo,Sim,Moderado,Não,Baixo,Sem Risco,20,Baixo Risco
+Lucas Oliveira,67,60-69 anos,Masculino,99.6,1.73,33.3,33.278759731364225,Obesidade,96.95772442588726,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Sim,Moderado,Não,Moderado,Não,Moderado,Sem Risco,35,Médio Risco
+Carolina Pereira,39,30-39 anos,Feminino,70.0,1.73,23.4,23.38868655818771,Peso Normal,100.5,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Alto,Não,Moderado,Não,Moderado,Sem Risco,0,Baixo Risco
+Larissa Martins,48,40-49 anos,Feminino,77.1,1.7055828220858895,27.116718587746625,26.5038369651686,Sobrepeso,94.1,Não,Não,Sim,Não,Não,Baixa,Não,Não,Sim,Não,Alto,Não,Baixo,Não,Baixo,Sem Risco,15,Baixo Risco
+Beatriz Moreira,58,50-59 anos,Feminino,75.8,1.74,25.0,25.03633240850839,Sobrepeso,97.2,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,10,Baixo Risco
+Maria Alves,56,50-59 anos,Outro,111.5,1.77,35.6,35.59002840818411,Obesidade,98.0,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Baixo,Não,Baixo,Sem Risco,15,Baixo Risco
+Fernanda Pereira,35,30-39 anos,Masculino,97.4,1.63,36.7,36.65926455643796,Obesidade,97.7,Sim,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Baixo,Sem Risco,55,Médio Risco
+João Pereira,37,30-39 anos,Feminino,56.4,1.68,20.0,19.982993197278915,Peso Normal,94.6,Não,Sim,Não,Não,Sim,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Larissa Dias,62,60-69 anos,Masculino,66.0,1.55,27.5,27.47138397502601,Sobrepeso,96.2,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,15,Baixo Risco
+Rafael Souza,37,30-39 anos,Masculino,61.0,1.68,21.6,21.612811791383223,Peso Normal,97.1,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,0,Baixo Risco
+Mariana Nunes 749,28,18-29 anos,Masculino,103.8,1.73,34.7,34.68208092485549,Obesidade,97.5,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Baixo,Não,Baixo,Sem Risco,25,Baixo Risco
+João Rodrigues,54,50-59 anos,Feminino,65.3,1.65,24.0,23.98530762167126,Peso Normal,93.2,Não,Sim,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Alto,Não,Moderado,Sem Risco,30,Médio Risco
+Gabriel Moura,44,40-49 anos,Masculino,29.2,1.89,8.2,18.5,Peso Normal,93.3,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,10,Baixo Risco
+Lucas Souza,38,30-39 anos,Feminino,61.9,1.79,19.3,19.31899753440904,Peso Normal,97.9,Não,Não,Não,Sim,Não,Média,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,15,Baixo Risco
+Ana Oliveira,55,50-59 anos,Feminino,77.7,1.72,26.3,26.264196863169285,Sobrepeso,100.1,Não,Não,Não,Não,Não,Alta,Sim,Não,Não,Não,Moderado,Não,Alto,Não,Alto,Sem Risco,35,Médio Risco
+Rafael Pereira,37,30-39 anos,Outro,51.3,1.76,16.6,16.56120867768595,Abaixo do Peso,94.7,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,10,Baixo Risco
+João Oliveira,47,40-49 anos,Feminino,81.0,1.66,29.4,29.3946871824648,Sobrepeso,96.3,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Alto,Sem Risco,5,Baixo Risco
+Maria Freitas,20,18-29 anos,Feminino,88.0,1.77,28.1,28.088991030674453,Sobrepeso,96.95772442588726,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Moderado,Sim,Baixo,Não,Baixo,Sem Risco,30,Médio Risco
+Camila Costa,56,50-59 anos,Feminino,88.0,1.59,34.8,34.80874965389027,Obesidade,101.7,Não,Não,Não,Não,Sim,Alta,Sim,Não,Não,Não,Baixo,Sim,Alto,Não,Baixo,Risco,70,Alto Risco
+Beatriz Pereira,51,50-59 anos,Feminino,90.3,1.53,38.6,38.57490708701781,Obesidade,94.6,Não,Não,Não,Não,Não,Média,Não,Não,Sim,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,40,Médio Risco
+Tiago Dias,56,50-59 anos,Feminino,75.2,1.69,26.3,26.329610307762337,Sobrepeso,96.95772442588726,Não,Não,Não,Não,Não,Baixa,Sim,Não,Não,Não,Baixo,Não,Moderado,Não,Baixo,Sem Risco,10,Baixo Risco
+João Nunes,53,50-59 anos,Feminino,54.8,1.77,17.5,17.491780778192727,Abaixo do Peso,101.4,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Sim,Moderado,Sem Risco,50,Médio Risco
+Carolina Costa,59,50-59 anos,Feminino,86.3,1.83,25.8,25.76965570784436,Sobrepeso,96.95772442588726,Não,Não,Não,Não,Sim,Média,Sim,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Risco,55,Médio Risco
+João Santos,64,60-69 anos,Outro,75.4,1.71,25.8,25.785711842960232,Sobrepeso,94.5,Não,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Não,Moderado,Sim,Baixo,Sem Risco,25,Baixo Risco
+Carolina Barbosa,36,30-39 anos,Masculino,67.2,1.65,24.7,24.683195592286506,Peso Normal,96.8,Não,Não,Não,Não,Não,Alta,Sim,Não,Sim,Não,Alto,Não,Moderado,Não,Moderado,Sem Risco,25,Baixo Risco
+Maria Rodrigues 843,40,40-49 anos,Masculino,68.1,1.72,23.0,23.019199567333693,Peso Normal,99.1,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Alto,Não,Baixo,Não,Baixo,Sem Risco,45,Médio Risco
+João Costa,43,40-49 anos,Feminino,79.6,1.66,28.9,28.886630860792568,Sobrepeso,98.2,Não,Não,Não,Não,Não,Média,Não,Sim,Não,Não,Moderado,Não,Alto,Não,Baixo,Sem Risco,40,Médio Risco
+Beatriz Costa,54,50-59 anos,Feminino,78.2994918699187,1.66,27.116718587746625,28.414679877311187,Sobrepeso,96.2,Sim,Não,Não,Não,Não,Baixa,Não,Não,Não,Não,Moderado,Sim,Alto,Não,Baixo,Sem Risco,25,Baixo Risco
+Mariana Alves,77,70+ anos,Feminino,84.4,1.72,28.5,28.52893455922121,Sobrepeso,97.0,Não,Não,Não,Não,Não,Média,Não,Não,Não,Sim,Baixo,Não,Moderado,Não,Moderado,Sem Risco,30,Médio Risco
+Gabriel Santos 918,42,40-49 anos,Feminino,57.6,1.74,19.0,19.024970273483948,Peso Normal,94.3,Não,Não,Não,Não,Não,Média,Sim,Não,Não,Não,Moderado,Não,Moderado,Não,Moderado,Sem Risco,25,Baixo Risco
+Carlos Pereira,18,18-29 anos,Masculino,95.5,1.68,33.8,33.836451247165535,Obesidade,95.2,Não,Não,Não,Não,Sim,Baixa,Não,Sim,Não,Não,Moderado,Não,Alto,Não,Baixo,Risco,60,Alto Risco
+André Costa,77,70+ anos,Outro,67.3,1.67,24.1,24.1313779626376,Peso Normal,92.4,Não,Não,Não,Não,Sim,Baixa,Sim,Não,Não,Sim,Moderado,Não,Baixo,Não,Baixo,Risco,50,Médio Risco
+Ana Ribeiro,45,40-49 anos,Feminino,68.8,1.66,25.0,24.96733923646393,Peso Normal,97.0,Não,Não,Não,Não,Sim,Baixa,Não,Não,Não,Não,Moderado,Não,Alto,Não,Baixo,Sem Risco,30,Médio Risco
+Rafael Martins,44,40-49 anos,Feminino,68.7,1.78,21.7,21.68286832470648,Peso Normal,96.7,Não,Não,Não,Não,Não,Média,Não,Não,Não,Não,Alto,Não,Baixo,Sim,Baixo,Sem Risco,15,Baixo Risco
+Tiago Moura,37,30-39 anos,Outro,40.2,1.73,13.4,13.431788566273514,Abaixo do Peso,94.8,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Baixo,Não,Moderado,Sim,Baixo,Risco,55,Médio Risco
+Larissa Araújo,84,70+ anos,Outro,75.2,1.72,25.4,25.419145484045437,Sobrepeso,96.95772442588726,Sim,Não,Não,Não,Não,Média,Não,Não,Não,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,45,Médio Risco
+Camila Alves,53,50-59 anos,Outro,93.7,1.73,31.3,31.30742757860269,Obesidade,96.95772442588726,Não,Não,Não,Sim,Não,Média,Não,Não,Sim,Não,Moderado,Não,Moderado,Não,Baixo,Sem Risco,30,Médio Risco
+Gabriel Alves,40,40-49 anos,Feminino,80.8,1.69,28.3,28.29032596897868,Sobrepeso,97.8,Não,Sim,Não,Não,Sim,Alta,Sim,Não,Não,Não,Moderado,Não,Baixo,Não,Moderado,Sem Risco,60,Alto Risco
+Paula Moreira 975,42,40-49 anos,Masculino,63.4,1.71,21.7,21.68188502445197,Peso Normal,94.7,Não,Sim,Não,Sim,Não,Média,Não,Não,Não,Não,Moderado,Não,Alto,Não,Alto,Sem Risco,25,Baixo Risco
+Paula Nunes,24,18-29 anos,Masculino,75.1,1.73,25.1,25.09271943599853,Sobrepeso,93.8,Não,Não,Não,Não,Não,Alta,Não,Não,Não,Não,Baixo,Não,Moderado,Não,Moderado,Sem Risco,40,Médio Risco
+Felipe Lima,36,30-39 anos,Feminino,65.4,1.67,23.5,23.450105776471013,Peso Normal,96.6,Não,Não,Não,Não,Sim,Média,Não,Não,Não,Não,Alto,Não,Moderado,Não,Baixo,Sem Risco,45,Médio Risco
